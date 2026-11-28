@@ -1,1 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="620" viewBox="0 0 1400 620" role="img" aria-labelledby="t d"><title id="t">Lemuel Njoroge — The Shadow Developer</title><desc id="d">Original anime-inspired shadow hunter beneath a violet eclipse, with a dark fantasy skyline and hunter interface panels.</desc><defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#05040d"/><stop offset=".5" stop-color="#170c29"/><stop offset="1" stop-color="#080b18"/></linearGradient><radialGradient id="m"><stop stop-color="#f3e8ff"/><stop offset=".35" stop-color="#c084fc"/><stop offset="1" stop-color="#4c1d95"/></radialGradient><linearGradient id="c" x2=".8" y2="1"><stop stop-color="#34204e"/><stop offset=".5" stop-color="#100d1d"/><stop offset="1" stop-color="#02030a"/></linearGradient><linearGradient id="v"><stop stop-color="#7c3aed"/><stop offset=".5" stop-color="#d8b4fe"/><stop offset="1" stop-color="#67e8f9"/></linearGradient><filter id="g"><feGaussianBlur stdDeviation="12"/></filter><pattern id="p" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#a78bfa" stroke-opacity=".08"/></pattern></defs><rect width="1400" height="620" rx="24" fill="url(#b)"/><rect width="1400" height="620" rx="24" fill="url(#p)"/><ellipse cx="940" cy="255" rx="370" ry="300" fill="#7e22ce" opacity=".28" filter="url(#g)"/><circle cx="945" cy="225" r="190" fill="url(#m)"/><circle cx="945" cy="225" r="225" fill="none" stroke="#c084fc" stroke-opacity=".55" stroke-width="2"/><circle cx="945" cy="225" r="255" fill="none" stroke="#a855f7" stroke-dasharray="4 13" opacity=".65"/><path d="M0 480l100-55 100 35 90-80 100 80 100-45 100 55 100-70 100 65 100-80 100 75 100-65 100 70 100-90 100 70v160H0Z" fill="#080812"/><g fill="#130d24" stroke="#6d28d9" stroke-opacity=".35"><path d="M0 500V380h65v120m12 0V420h50v80m20 0V350h65v150m880 0V400h60v100m15 0V340h65v160m15 0V410h65v90m15 0V365h70v135"/></g><ellipse cx="780" cy="540" rx="210" ry="35" fill="#9333ea" opacity=".35" filter="url(#g)"/><path d="M650 560q25-160 55-215 28-65 80-82 55 20 82 82 38 80 55 215l-60 25H700Z" fill="url(#c)" stroke="#8b5cf6" stroke-width="3" stroke-opacity=".7"/><path d="M710 365q-75 65-110 185l85 20 70-180m80-25q80 65 120 185l-85 20-75-180" fill="#080711" stroke="#a855f7" stroke-opacity=".65" stroke-width="3"/><path d="M735 285q12-55 55-60 45 8 58 65l-15 65h-82Z" fill="#070610" stroke="#a78bfa" stroke-width="2"/><path d="M725 295q12-72 65-72 48 8 65 75-38-24-66-19-32-5-64 16Z" fill="#05050c" stroke="#7c3aed" stroke-width="3"/><path d="M752 316l27 5 18 0 26-6" fill="none" stroke="#e9d5ff" stroke-width="4" filter="url(#g)"/><path d="M780 320l10 2 10-2" stroke="#67e8f9" stroke-width="3"/><path d="M700 405q-65 60-90 130m255-130q75 60 100 130" fill="none" stroke="#a855f7" stroke-width="5" opacity=".6" filter="url(#g)"/><g fill="#d8b4fe"><circle cx="570" cy="280" r="3"/><circle cx="1035" cy="360" r="3"/><circle cx="620" cy="200" r="2"/><circle cx="1090" cy="160" r="3"/><circle cx="520" cy="430" r="2"/><circle cx="1010" cy="475" r="2"/></g><g font-family="Segoe UI,Arial,sans-serif"><text x="82" y="104" fill="#c4b5fd" font-size="17" letter-spacing="7" font-weight="700">HUNTER PROFILE // 001</text><text x="78" y="190" fill="#fff" font-size="67" font-weight="900">LEMUEL</text><text x="78" y="258" fill="#c084fc" font-size="67" font-weight="900">NJOROGE</text><path d="M82 284H470" stroke="url(#v)" stroke-width="3"/><text x="84" y="326" fill="#e9d5ff" font-size="20" letter-spacing="3">THE SHADOW DEVELOPER</text><text x="84" y="372" fill="#b9a9d6" font-size="18">Software Engineering Student · Kenya</text><text x="84" y="418" fill="#a78bfa" font-size="16" letter-spacing="2">FRONTEND / AI / CREATIVE ENGINEERING</text><rect x="82" y="468" width="320" height="54" rx="8" fill="#180e2b" stroke="#8b5cf6"/><text x="105" y="502" fill="#e9d5ff" font-size="15">STATUS: ALWAYS LEVELING UP</text></g><g font-family="monospace"><rect x="1090" y="45" width="255" height="108" rx="12" fill="#100b20" fill-opacity=".9" stroke="#a78bfa"/><text x="1112" y="76" fill="#c4b5fd" font-size="13">PLAYER CLASS</text><text x="1112" y="111" fill="white" font-size="21">CODE HUNTER</text><rect x="1085" y="450" width="260" height="112" rx="12" fill="#100b20" fill-opacity=".9" stroke="#67e8f9"/><text x="1107" y="480" fill="#67e8f9" font-size="13">ACTIVE QUEST</text><text x="1107" y="511" fill="white" font-size="17">BUILD · LEARN · REPEAT</text><text x="1107" y="538" fill="#a78bfa" font-size="12">[ QUEST IN PROGRESS ]</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Lemuel Njoroge — Software Engineering</title>
+  <desc id="desc">A dark navy technology banner with cyan and violet gradients, subtle grid lines, and the words Build. Learn. Engineer.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset=".55" stop-color="#0b1930"/>
+      <stop offset="1" stop-color="#11152b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset=".55" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="42%" r="55%">
+      <stop offset="0" stop-color="#2563eb" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#8bb8d8" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+    <filter id="blur"><feGaussianBlur stdDeviation="24"/></filter>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#glow)"/>
+  <circle cx="1000" cy="80" r="115" fill="#2563eb" opacity=".16" filter="url(#blur)"/>
+  <circle cx="1080" cy="245" r="100" fill="#7c3aed" opacity=".13" filter="url(#blur)"/>
+  <g fill="none" stroke="url(#accent)" opacity=".7">
+    <circle cx="1010" cy="160" r="92" stroke-width="1.5"/>
+    <circle cx="1010" cy="160" r="66" stroke-width="1" stroke-dasharray="5 9"/>
+    <path d="M910 160h200M1010 60v200" stroke-width="1" opacity=".45"/>
+    <path d="M940 95l140 130M1080 95L940 225" stroke-width="1" opacity=".3"/>
+  </g>
+  <g transform="translate(82 78)">
+    <rect x="0" y="0" width="4" height="150" rx="2" fill="url(#accent)"/>
+    <text x="28" y="58" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="-1.5">LEM﻿UEL NJOROGE</text>
+    <text x="30" y="100" fill="#b8c7dc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21" letter-spacing="2.1">SOFTWARE ENGINEERING  /  FRONTEND DEVELOPMENT</text>
+    <text x="30" y="142" fill="url(#accent)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" letter-spacing="3.4">BUILD  •  LEARN  •  ENGINEER</text>
+  </g>
+  <g fill="#dbeafe" opacity=".7">
+    <circle cx="865" cy="72" r="2"/><circle cx="1124" cy="118" r="2"/><circle cx="895" cy="260" r="2"/><circle cx="1150" cy="245" r="2"/>
+  </g>
+</svg>
