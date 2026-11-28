@@ -1,129 +1,79 @@
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/LemuelXd/LemuelXD/main/assets/profile-banner.svg" alt="Lemuel Njoroge — Software Engineering, Frontend Development" width="100%" />
+</p>
 
-<img src="https://raw.githubusercontent.com/LemuelXd/LemuelXD/main/assets/profile-banner.svg" alt="Lemuel Njoroge — The Shadow Developer" width="100%" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=900&color=67E8F9&center=true&vCenter=true&width=720&lines=Building+useful+digital+experiences;Developing+modern+web+applications;Exploring+AI+and+intelligent+systems;Learning+by+building+and+refining" alt="Animated introduction" />
+</p>
 
-<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2400&pause=650&color=C084FC&center=true&vCenter=true&width=850&height=45&lines=Welcome+to+my+Hunter+Interface.;Frontend+developer+in+the+making.;Turning+ideas+into+interactive+experiences.;Learning.+Building.+Evolving." alt="Animated hunter introduction" /></a>
+<p align="center">
+  <a href="https://portfolio-lemuel.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit-0B1220?style=for-the-badge&logo=vercel&logoColor=67E8F9" alt="Visit portfolio" /></a>
+  <a href="mailto:njorogelem@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact-0B1220?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email Lemuel" /></a>
+  <a href="https://github.com/LemuelXd"><img src="https://img.shields.io/badge/GITHUB-LemuelXd-0B1220?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub profile" /></a>
+</p>
 
-<a href="https://portfolio-lemuel.vercel.app/"><img src="https://img.shields.io/badge/ENTER_MY_PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="mailto:njorogelem@gmail.com"><img src="https://img.shields.io/badge/CONTACT_THE_HUNTER-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
-<a href="https://github.com/LemuelXd"><img src="https://img.shields.io/badge/GITHUB_PROFILE-18181B?style=for-the-badge&logo=github&logoColor=white" /></a>
+---
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:090611,50:7c3aed,100:c084fc&height=3&section=header" width="100%" />
+## About
 
-</div>
+I'm **Lemuel Njoroge**, a Software Engineering student at **Kirinyaga University, Kenya**, interested in building practical software and thoughtful digital experiences.
 
-## ◈ PLAYER PROFILE
+My current focus is frontend development with React and TypeScript, responsive interface design, and exploring how AI can make applications more useful. I enjoy taking an idea from an early concept to a working product while strengthening the engineering fundamentals behind it.
 
-> *“A developer is not defined by the tools they use, but by the problems they learn to solve.”*
+## Technology
 
-Hey, I'm **Lemuel Njoroge**, a Software Engineering student at **Kirinyaga University, Kenya** 🇰🇪.
+**Languages**
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts" alt="HTML, CSS, JavaScript and TypeScript" />
+</p>
 
-I'm focused on frontend engineering, building responsive and interactive web experiences with **React** and **TypeScript**, while exploring practical ways to integrate **AI** into useful applications. I'm also strengthening my foundations in software engineering, databases, and user-centred design.
+**Frameworks and UI**
+<p>
+  <img src="https://skillicons.dev/icons?i=react,tailwind,vite" alt="React, Tailwind CSS and Vite" />
+</p>
 
-| Hunter attributes | Current profile |
-|---|---|
-| **Class** | Software Engineering Student |
-| **Specialization** | Frontend Development |
-| **Current focus** | React · TypeScript · UI engineering |
-| **Exploring** | AI integration · APIs · Backend fundamentals |
-| **Operating principle** | Learn continuously. Build deliberately. |
+**Tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Git, GitHub, Visual Studio Code and Figma" />
+</p>
 
-## ◈ SKILL TREE
+**Working knowledge:** responsive web design, interactive interfaces, UI/UX fundamentals and database management fundamentals.
 
-*Abilities unlocked through learning and hands-on projects.*
+**Exploring:** AI API integration, backend development, database architecture and software design.
 
-<div align="center">
+## Selected Work
 
-**CORE LANGUAGES**
-<br/>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark" alt="HTML CSS JavaScript TypeScript" />
+### [LostLink AI](https://github.com/LostLinkAi/lostlinkai_frontend)
+A collaborative frontend project exploring a smarter lost-property experience. It brings together lost and found reports and presents potential matches to help people reconnect with misplaced belongings.
 
-**FRONTEND ARSENAL**
-<br/>
-<img src="https://skillicons.dev/icons?i=react,tailwind,vite&theme=dark" alt="React Tailwind Vite" />
+**React 19** · **TypeScript** · **Vite** · **React Router** · **Framer Motion**
 
-**DEVELOPER TOOLS**
-<br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" alt="Git GitHub VS Code Figma" />
+<sub>The current repository describes a frontend prototype: demo data is stored locally and match scores are illustrative, not proof of ownership.</sub>
 
-</div>
+[View repository →](https://github.com/LostLinkAi/lostlinkai_frontend)
 
-- **Interface crafting:** Responsive layouts, interactive UI, component-based development.
-- **Design awareness:** UI/UX fundamentals, usability, and visual consistency.
-- **Data foundations:** Database management fundamentals and working with application data.
-- **AI exploration:** Learning to connect AI APIs and intelligent features to web applications.
+### [Personal Portfolio](https://portfolio-lemuel.vercel.app/)
+My personal portfolio: a place to explore my development work, technical interests and ongoing journey in software engineering.
 
-## ◈ DUNGEON LOG — SELECTED BUILDS
+**React** · **TypeScript** · **Vite**
 
-<table>
-<tr>
-<td width="50%" valign="top">
+[Live portfolio →](https://portfolio-lemuel.vercel.app/) · [Source code →](https://github.com/LemuelXd/actual-portfoliuo)
 
-### 🟣 LostLink AI
-<a href="https://github.com/LostLinkAi/lostlinkai_frontend"><img src="https://img.shields.io/badge/OPEN_DUNGEON-7C3AED?style=for-the-badge&logo=github&logoColor=white" /></a>
+## Current Interests
 
-A collaborative lost-and-found frontend concept designed to help people reconnect with misplaced belongings through item reports and potential matches.
+- Building responsive, accessible and maintainable web interfaces.
+- Deepening my understanding of React and TypeScript.
+- Exploring practical AI integrations.
+- Strengthening backend, database and software architecture fundamentals.
 
-**Tech:** React 19 · TypeScript · Vite · React Router · Framer Motion
+## Connect
 
-<sub>Prototype note: uses local demo data and illustrative match scores. Suggested matches are not proof of ownership.</sub>
+<p>
+  <a href="https://portfolio-lemuel.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0B1220?style=flat-square&logo=vercel&logoColor=67E8F9" alt="Portfolio" /></a>
+  <a href="mailto:njorogelem@gmail.com"><img src="https://img.shields.io/badge/Email-0B1220?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+  <a href="https://github.com/LemuelXd"><img src="https://img.shields.io/badge/GitHub-0B1220?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
+</p>
 
-</td>
-<td width="50%" valign="top">
-
-### 🔮 Personal Portfolio
-<a href="https://portfolio-lemuel.vercel.app/"><img src="https://img.shields.io/badge/VIEW_LIVE-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-
-My personal space for showcasing projects, sharing what I'm learning, and documenting my growth as a software engineering student.
-
-**Tech:** React · TypeScript · Vite · Tailwind CSS · Framer Motion
-
-<a href="https://github.com/LemuelXd/actual-portfoliuo">Explore the source repository →</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ⚙️ Number System Converter
-<a href="https://github.com/LemuelXd/Number-System-converter"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-7C3AED?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-A programming project focused on converting values between number systems.
-
-</td>
-<td width="50%" valign="top">
-
-### 🧭 Next Mission
-**Deeper engineering fundamentals**
-
-Improving problem-solving, maintainable code, backend concepts, databases, accessibility, and practical AI integration.
-
-</td>
-</tr>
-</table>
-
-## ◈ ACTIVE QUESTS
-
-- [ ] Build stronger foundations in JavaScript and TypeScript.
-- [ ] Improve React architecture and reusable component design.
-- [ ] Explore backend development, databases, and API design.
-- [ ] Integrate AI capabilities into practical applications.
-- [ ] Keep improving accessibility, performance, and responsive UX.
-
-## ◈ OPEN A COMMUNICATION PORTAL
-
-I'm glad to connect with developers, exchange ideas, learn from other builders, and collaborate on meaningful projects.
-
-<div align="center">
-
-<a href="https://portfolio-lemuel.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-171027?style=for-the-badge&logo=vercel&logoColor=C084FC" /></a>
-<a href="mailto:njorogelem@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Let's_talk-171027?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
-<a href="https://github.com/LemuelXd"><img src="https://img.shields.io/badge/GITHUB-Follow-171027?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090611,50:581c87,100:a855f7&height=120&section=footer" width="100%" />
-
-**BUILD WITH CURIOSITY. LEVEL UP THROUGH CREATION.**
-
-<sub>Hunter system standing by · Thanks for visiting ✦</sub>
-
-</div>
+<p align="center">
+  <sub>Curious by nature. Building with purpose.</sub>
+</p>
