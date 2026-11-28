@@ -1,126 +1,129 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/LemuelXd/LemuelXD/main/assets/profile-banner.svg" alt="Lemuel Njoroge — Software Engineering Student" width="100%" />
+<img src="https://raw.githubusercontent.com/LemuelXd/LemuelXD/main/assets/profile-banner.svg" alt="Lemuel Njoroge — The Shadow Developer" width="100%" />
 
-<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=700&color=67E8F9&center=true&vCenter=true&width=760&height=48&lines=I+turn+ideas+into+interactive+experiences.;Frontend+developer+in+progress.;Exploring+AI%2C+web+technologies+%26+good+engineering.;Always+building.+Always+learning." alt="Animated introduction" /></a>
+<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2400&pause=650&color=C084FC&center=true&vCenter=true&width=850&height=45&lines=Welcome+to+my+Hunter+Interface.;Frontend+developer+in+the+making.;Turning+ideas+into+interactive+experiences.;Learning.+Building.+Evolving." alt="Animated hunter introduction" /></a>
 
-<a href="https://portfolio-lemuel.vercel.app/"><img src="https://img.shields.io/badge/✦_EXPLORE_MY_PORTFOLIO-0B1020?style=for-the-badge&logo=vercel&logoColor=67E8F9" /></a>
-<a href="mailto:njorogelem@gmail.com"><img src="https://img.shields.io/badge/LET'S_TALK-0B1020?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
-<a href="https://github.com/LemuelXd"><img src="https://img.shields.io/badge/GITHUB-LemuelXd-0B1020?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://portfolio-lemuel.vercel.app/"><img src="https://img.shields.io/badge/ENTER_MY_PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="mailto:njorogelem@gmail.com"><img src="https://img.shields.io/badge/CONTACT_THE_HUNTER-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
+<a href="https://github.com/LemuelXd"><img src="https://img.shields.io/badge/GITHUB_PROFILE-18181B?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22d3ee,50:3b82f6,100:a78bfa&height=2&section=header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:090611,50:7c3aed,100:c084fc&height=3&section=header" width="100%" />
 
 </div>
 
-## ⚡ WHO'S BEHIND THE CODE?
+## ◈ PLAYER PROFILE
 
-Hey, I'm **Lemuel Njoroge** — a Software Engineering student at **Kirinyaga University, Kenya** 🇰🇪, driven by curiosity and the satisfaction of turning ideas into working digital experiences.
+> *“A developer is not defined by the tools they use, but by the problems they learn to solve.”*
 
-I’m focused on **frontend engineering**, crafting responsive interfaces with React and TypeScript, and exploring practical ways to bring **AI into modern applications**. I care about more than making things look good: I’m building the fundamentals to make them work well, too.
+Hey, I'm **Lemuel Njoroge**, a Software Engineering student at **Kirinyaga University, Kenya** 🇰🇪.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+I'm focused on frontend engineering, building responsive and interactive web experiences with **React** and **TypeScript**, while exploring practical ways to integrate **AI** into useful applications. I'm also strengthening my foundations in software engineering, databases, and user-centred design.
 
-### 🎯 What I'm about
-- Building clean, interactive web experiences
-- Exploring AI-powered product ideas
-- Learning by shipping and improving projects
-- Growing stronger in software engineering fundamentals
+| Hunter attributes | Current profile |
+|---|---|
+| **Class** | Software Engineering Student |
+| **Specialization** | Frontend Development |
+| **Current focus** | React · TypeScript · UI engineering |
+| **Exploring** | AI integration · APIs · Backend fundamentals |
+| **Operating principle** | Learn continuously. Build deliberately. |
 
-</td>
-<td width="50%" valign="top">
+## ◈ SKILL TREE
 
-### 🧭 Current direction
-- **Frontend:** React, TypeScript, responsive UI
-- **Design:** UI/UX principles and usability
-- **Next up:** Backend, databases and architecture
-- **Curiosity:** AI APIs and intelligent features
+*Abilities unlocked through learning and hands-on projects.*
 
-</td>
-</tr>
-</table>
+<div align="center">
 
-## 🧰 MY TECH TOOLKIT
+**CORE LANGUAGES**
+<br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark" alt="HTML CSS JavaScript TypeScript" />
 
-<p align="center"><b>LANGUAGES</b></p>
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark" alt="HTML, CSS, JavaScript, TypeScript" />
-</p>
+**FRONTEND ARSENAL**
+<br/>
+<img src="https://skillicons.dev/icons?i=react,tailwind,vite&theme=dark" alt="React Tailwind Vite" />
 
-<p align="center"><b>FRAMEWORKS & STYLING</b></p>
-<p align="center">
-<img src="https://skillicons.dev/icons?i=react,tailwind,vite&theme=dark" alt="React, Tailwind CSS, Vite" />
-</p>
+**DEVELOPER TOOLS**
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" alt="Git GitHub VS Code Figma" />
 
-<p align="center"><b>TOOLS I BUILD WITH</b></p>
-<p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" alt="Git, GitHub, VS Code, Figma" />
-</p>
+</div>
 
-<p align="center">
-<img src="https://img.shields.io/badge/Responsive_Design-0b1220?style=flat-square&logo=googlechrome&logoColor=67e8f9" />
-<img src="https://img.shields.io/badge/UI%2FUX_Fundamentals-0b1220?style=flat-square&logo=figma&logoColor=a78bfa" />
-<img src="https://img.shields.io/badge/AI_API_Exploration-0b1220?style=flat-square&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Database_Fundamentals-0b1220?style=flat-square&logo=postgresql&logoColor=67e8f9" />
-</p>
+- **Interface crafting:** Responsive layouts, interactive UI, component-based development.
+- **Design awareness:** UI/UX fundamentals, usability, and visual consistency.
+- **Data foundations:** Database management fundamentals and working with application data.
+- **AI exploration:** Learning to connect AI APIs and intelligent features to web applications.
 
-## 🚀 SELECTED BUILDS
+## ◈ DUNGEON LOG — SELECTED BUILDS
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>🔎 LostLink AI</h3>
-<a href="https://github.com/LostLinkAi/lostlinkai_frontend"><img src="https://img.shields.io/badge/OPEN_PROJECT-View_Repository-111827?style=for-the-badge&logo=github" /></a>
+### 🟣 LostLink AI
+<a href="https://github.com/LostLinkAi/lostlinkai_frontend"><img src="https://img.shields.io/badge/OPEN_DUNGEON-7C3AED?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 A collaborative lost-and-found frontend concept designed to help people reconnect with misplaced belongings through item reports and potential matches.
 
-**Built with**
+**Tech:** React 19 · TypeScript · Vite · React Router · Framer Motion
 
-<img src="https://skillicons.dev/icons?i=react,ts,vite&theme=dark" />
-
-<sub>Frontend prototype: uses local demo data and illustrative match scores. A suggested match is not proof of ownership.</sub>
+<sub>Prototype note: uses local demo data and illustrative match scores. Suggested matches are not proof of ownership.</sub>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🌐 Personal Portfolio</h3>
-<a href="https://portfolio-lemuel.vercel.app/"><img src="https://img.shields.io/badge/VISIT_LIVE-Explore_Portfolio-111827?style=for-the-badge&logo=vercel" /></a>
+### 🔮 Personal Portfolio
+<a href="https://portfolio-lemuel.vercel.app/"><img src="https://img.shields.io/badge/VIEW_LIVE-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 
-My digital space to present my work, share what I’m learning, and document my journey as a software engineering student.
+My personal space for showcasing projects, sharing what I'm learning, and documenting my growth as a software engineering student.
 
-**Built with**
+**Tech:** React · TypeScript · Vite · Tailwind CSS · Framer Motion
 
-<img src="https://skillicons.dev/icons?i=react,ts,vite&theme=dark" />
+<a href="https://github.com/LemuelXd/actual-portfoliuo">Explore the source repository →</a>
 
-<sub><a href="https://github.com/LemuelXd/actual-portfoliuo">Browse the source code →</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚙️ Number System Converter
+<a href="https://github.com/LemuelXd/Number-System-converter"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-7C3AED?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+A programming project focused on converting values between number systems.
+
+</td>
+<td width="50%" valign="top">
+
+### 🧭 Next Mission
+**Deeper engineering fundamentals**
+
+Improving problem-solving, maintainable code, backend concepts, databases, accessibility, and practical AI integration.
 
 </td>
 </tr>
 </table>
 
-## 🧪 WHAT I'M EXPLORING
+## ◈ ACTIVE QUESTS
 
-- ⚙️ Writing maintainable React and TypeScript applications
-- 🤖 Integrating AI APIs into useful product experiences
-- 🗄️ Understanding backend systems, databases and API design
-- 🎨 Improving interface design, accessibility and user experience
-- 🧠 Strengthening core software engineering problem-solving skills
+- [ ] Build stronger foundations in JavaScript and TypeScript.
+- [ ] Improve React architecture and reusable component design.
+- [ ] Explore backend development, databases, and API design.
+- [ ] Integrate AI capabilities into practical applications.
+- [ ] Keep improving accessibility, performance, and responsive UX.
 
-## 🤝 LET'S CONNECT
+## ◈ OPEN A COMMUNICATION PORTAL
 
-I'm always glad to connect with developers, learn from other builders, and collaborate on ideas that solve real problems.
-
-<p align="center">
-<a href="https://portfolio-lemuel.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit-0b1020?style=for-the-badge&logo=vercel&logoColor=67e8f9" /></a>
-<a href="mailto:njorogelem@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Say_Hello-0b1020?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
-<a href="https://github.com/LemuelXd"><img src="https://img.shields.io/badge/GITHUB-Follow-0b1020?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
+I'm glad to connect with developers, exchange ideas, learn from other builders, and collaborate on meaningful projects.
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:3b82f6,100:a78bfa&height=110&section=footer" width="100%" />
-<b>BUILD WITH CURIOSITY. ENGINEER WITH PURPOSE.</b>
-<br/>
-<sub>Thanks for stopping by ✨</sub>
+
+<a href="https://portfolio-lemuel.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-171027?style=for-the-badge&logo=vercel&logoColor=C084FC" /></a>
+<a href="mailto:njorogelem@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Let's_talk-171027?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
+<a href="https://github.com/LemuelXd"><img src="https://img.shields.io/badge/GITHUB-Follow-171027?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090611,50:581c87,100:a855f7&height=120&section=footer" width="100%" />
+
+**BUILD WITH CURIOSITY. LEVEL UP THROUGH CREATION.**
+
+<sub>Hunter system standing by · Thanks for visiting ✦</sub>
+
 </div>
